@@ -1,4 +1,3 @@
-# Installation
 ## Windows
 1. Download the [latest release](https://github.com/N0chteil-Productions/Apple-Music-RPC/releases/latest)
 2. Open the **AMRPC-Installer.exe** file
