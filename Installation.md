@@ -17,4 +17,4 @@ _Currently not supported_
 _Currently not supported_
 
 ### Requirements
-* Ubuntu 14.04 or newer/Fedora 24 or newer or/Debian 8 or newer
+* Ubuntu 14.04 or later/Fedora 24 or later or/Debian 8 or later
