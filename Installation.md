@@ -1,10 +1,10 @@
 ## Windows
-1. Download the [latest release](https://github.com/N0chteil-Productions/Apple-Music-RPC/releases/latest)
+1. Download the [latest release](https://github.com/ZephraCloud/Apple-Music-RPC/releases/latest)
 2. Open the **AMRPC-Installer.exe** file
 3. Done!
 
 ### Requirements
-* [iTunes](https://www.microsoft.com/p/itunes/9pb2mz1zmb1s?rtc=1&activetab=pivot:overviewtab)
+* [iTunes](https://www.microsoft.com/p/itunes/9pb2mz1zmb1s) or [Apple Music Electron](https://github.com/Apple-Music-Electron/Apple-Music-Electron/releases/latest) (Apple Music Electron is available for version 3.0.0 and higher)
 * Windows 7 or later
 
 ## macOS 
