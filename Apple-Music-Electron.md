@@ -13,7 +13,7 @@ For a better overview we've created a table with the differences/commonalities.
 _*¹ Can currently receive updates, but will be discontinued soon_
 
 # How to use AMRPC for AME
-1. Download the file [amrpc.js](asd)
+1. Download the file [amrpc.js]()
 
 ## Windows
 2. Press **WIN** + **R** and type **%appdata%**
