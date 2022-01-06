@@ -1,5 +1,5 @@
 # Why should I use AMRPC for AME and not the integrated Discord RPC?
-For a better overview we've created a table with the differences/commonalities.
+For a better overview, we've created a table with the differences/commonalities.
 
 |                                         | AMRPC         | Apple Music Electron RPC |
 | --------------------------------------- | ------------- | ------------------------ |
@@ -13,6 +13,7 @@ For a better overview we've created a table with the differences/commonalities.
 _*¹ Can currently receive updates, but will be discontinued soon_
 
 # How to use AMRPC for AME
+_From version 3.2.1 and higher the plugin is installed automatically._
 1. Download the file [amrpc.js](https://github.com/ZephraCloud/Apple-Music-RPC/releases/download/v3.0.0/amrpc.js)
 
 ## Windows
