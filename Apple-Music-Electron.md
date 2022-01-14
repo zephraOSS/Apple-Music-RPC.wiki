@@ -6,11 +6,11 @@ For a better overview, we've created a table with the differences/commonalities.
 | Album/song artwork                      | ✅            | ❌                      |
 | Custom RPC text                         | ✅            | ❌                      |
 | Hide on pause (your choice)             | ✅            | ✅                      |
-| Receives updates                        | ✅            | ❌*¹                    |
+| Receives updates                        | ✅            | ❌                      |
 | Usable for multiple apps (iTunes, AME)  | ✅            | ❌                      |
-| Listening to music together with others | ✅            | ❌                      |
+| Listening to music together with others | ✅*¹          | ❌                      |
 
-_*¹ Can currently receive updates, but will be discontinued soon_
+_*¹ Currently under development_
 
 # How to use AMRPC for AME
 _From version 3.2.1 and higher the plugin is installed automatically._
