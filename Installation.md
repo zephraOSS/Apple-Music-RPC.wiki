@@ -7,11 +7,20 @@
 * [iTunes](https://www.microsoft.com/p/itunes/9pb2mz1zmb1s) or [Apple Music Electron](https://github.com/Apple-Music-Electron/Apple-Music-Electron/releases/latest) (Apple Music Electron is available for version 3.0.0 and higher)
 * Windows 7 or later
 
-## macOS 
-_Currently not supported_
+## macOS
+1. Download the [latest release](https://github.com/ZephraCloud/Apple-Music-RPC/releases/latest)
+2. Open the **AMRPC-Installer-macOS.dmg** file
+3. You should now see this:
+<br>![Move to Applications folder](https://user-images.githubusercontent.com/53608074/151449908-b733f97c-03b1-48a4-bfe9-02e1e8ba4e5c.png)
+4. Click **Applications**, click the Apple Music logo and move it to the **Applications** folder
+5. Close the window
+6. Done!
+
+### Do I need arm64 or x64?
+Open **About This Mac**. If you see Apple M1 (or higher) in the "Chip" (or "Processor") section, you need to download arm64. If not, then x64.
 
 ### Requirements
-* 10.11 or later
+* macOS 10.11 (El Capitan) or later
 
 ## Linux
 _Currently not supported_
