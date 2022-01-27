@@ -14,12 +14,14 @@ _*¹ Currently under development_
 
 # How to use AMRPC for AME
 _From version 3.2.1 and higher the plugin is installed automatically._
-1. Download the file [amrpc.js](https://github.com/ZephraCloud/Apple-Music-RPC/releases/download/v3.0.0/amrpc.js)
 
-## Windows
-2. Press **WIN** + **R** and type **%appdata%**
-3. Open the folder **AppleMusic**
-4. Open the folder **plugins** _or create it_
-5. Add the file **amrpc.js** to the folder
-6. Open the AMRPC settings and select "Apple Music Electron" in the service selector
-7. Restart AMRPC and Apple Music Electron
+1. select "Apple Music Electron" as a service in the AMRPC settings
+3. Restart the app
+2. done! 🎉
+
+## Important for macOS
+1. open **System Preferences**
+2. go to **Security & Privacy**
+3. select **Privacy**
+4. scroll down until you see **Automation**
+5. activate **System Events** for AMRPC
