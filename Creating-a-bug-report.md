@@ -3,7 +3,7 @@
 3. fill out the fields
 
 # Helpful information:
-## Steps to reproduce the behavior
+## How do I find the log file?
 ### Windows
 1. press **WIN** + **R**
 2. insert **%appdata%**
