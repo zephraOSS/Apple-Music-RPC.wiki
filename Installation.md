@@ -8,6 +8,8 @@
 * Windows 7 or later
 
 ## macOS
+*Important: Since we don't have an Apple developer license (which costs $99/year), you will need to manually grant AMRPC access. [Learn more](https://support.apple.com/en-us/HT202491#:~:text=If%20you%20want%20to%20open%20an%20app%20that%20hasn%E2%80%99t%20been%20notarized%20or%20is%20from%20an%20unidentified%20developer)*
+
 1. Download the [latest release](https://github.com/ZephraCloud/Apple-Music-RPC/releases/latest)
 2. Open the **AMRPC-Installer-macOS.dmg** file
 3. You should now see this:
