@@ -2,7 +2,7 @@
 2. select **Bug Report**
 3. fill out the fields
 
-# Helpful information:
+# Helpful information
 ## How do I find the log file?
 ### Windows
 1. press **WIN** + **R**
