@@ -12,6 +12,6 @@
 
 ### macOS
 1. right-click **Finder** in the Dock
-2. press **Go to folder...**
+2. press **Go to Folder...**
 3. type: "/User/*YOUR_USERNAME*/Library/Logs/amrpc"
 4. [upload the **main.log** file](https://docs.github.com/get-started/writing-on-github/working-with-advanced-formatting/attaching-files)
