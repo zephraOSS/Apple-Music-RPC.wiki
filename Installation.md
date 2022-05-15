@@ -4,7 +4,7 @@
 3. Done!
 
 ### Requirements
-* [iTunes](https://www.microsoft.com/p/itunes/9pb2mz1zmb1s) or [Apple Music Electron](https://github.com/Apple-Music-Electron/Apple-Music-Electron/releases/latest) (Apple Music Electron is available for version 3.0.0 - 4.0.0)
+* [iTunes](https://www.microsoft.com/p/itunes/9pb2mz1zmb1s)
 * Windows 7 or later
 
 ## macOS
