@@ -1,5 +1,7 @@
+**Apple Music Electron is no longer supported as of version 4**
+
 # Why should I use AMRPC for AME and not the integrated Discord RPC?
-For a better overview, we've created a table with the differences/commonalities.
+We've created a table with the differences/commonalities for a better overview.
 
 |                                         | AMRPC         | Apple Music Electron RPC |
 | --------------------------------------- | ------------- | ------------------------ |
