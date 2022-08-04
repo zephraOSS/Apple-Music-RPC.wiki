@@ -1,3 +1,4 @@
+# MOVED TO [https://docs.amrpc.zephra.cloud/](https://docs.amrpc.zephra.cloud/)
 # Welcome to the Apple-Music-RPC wiki!
 
 ### Quick links:
